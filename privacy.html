@@ -25,9 +25,8 @@
 <main>
 <article class="document verre">
   <h1>Privacy Policy</h1>
-  <p class="maj">Last updated: 28 October 2026</p>
-  <p>Trunk collects no personal data. There is no account, no sign-up, and no
-  server belonging to us.</p>
+  <p class="maj">Last updated: 19 December 2026</p>
+  <p>Trunk collects no personal data. There is no account, no sign-up, and no server belonging to us.</p>
 
   <h2>What is kept on your device</h2>
   <ul>
@@ -42,37 +41,30 @@
   <p>None of this is sent anywhere.</p>
 
   <h2>Your credentials</h2>
-  <p>The username and password for your source are kept in the iOS Keychain,
-  encrypted by the system. The catalogue cache is encrypted as well.</p>
+  <p>The username and password for your source, or the address of your M3U playlist, are kept in the iOS Keychain, encrypted by the system. They are written to no other file: the address of a channel or film is rebuilt at the moment it is played. The catalogue cache is encrypted as well.</p>
 
   <h2>What the application contacts</h2>
   <ul>
-    <li>Your IPTV provider&rsquo;s server, whose address you enter yourself. It
-    receives your credentials and sees what you play. Trunk has no control over
-    what it does with that: refer to its own terms.</li>
-    <li>TMDB, for posters, synopses and metadata. Only a title or a film
-    identifier is sent to it, never any information about you.</li>
-    <li>YouTube, for thumbnails and trailer playback. A trailer plays in a
-    YouTube web view: it sets cookies and passes your IP address to Google. This
-    is the only place in the application where that happens.</li>
-    <li>A Google connectivity test endpoint and a Cloudflare speed test
-    endpoint, used only to diagnose a playback problem. They receive your IP
-    address, nothing else.</li>
+    <li>Your IPTV provider&rsquo;s server, whose address you enter yourself. It receives your credentials and sees what you play. Trunk has no control over what it does with that: refer to its own terms. Many providers only give an http:// address: your credentials then travel unencrypted, as with any application that uses that server. If your provider offers an https:// address, prefer it.</li>
+    <li>The image servers named by your playlist, for channel logos and some posters. They are chosen by your provider, not by Trunk, and they receive your IP address.</li>
+    <li>TMDB, for posters, synopses and metadata. Only a title or a film identifier is sent to it, never any information about you.</li>
+    <li>YouTube, for thumbnails and trailer playback. A trailer plays in a YouTube web view, in “privacy-enhanced mode” (youtube-nocookie.com): on playback, it may set cookies, and it passes your IP address to Google. This is the only place in the application where that happens.</li>
+    <li>A Google connectivity test endpoint and a Cloudflare speed test endpoint, used only to diagnose a playback problem. They receive your IP address, nothing else.</li>
     <li>Apple&rsquo;s App Store, to find out whether a new version of Trunk is available. It receives your IP address, your device&rsquo;s country and the app&rsquo;s language, nothing else.</li>
   </ul>
 
   <h2>No tracking</h2>
   <p>No tracking, no advertising, no telemetry, no analytics.</p>
 
+  <h2>Writing to us</h2>
+  <p>If you write to us from the application, the message is sent from your own mail app: we receive your email address and, below your text, the Trunk version, the device model and the iOS version. When you write from the troubleshooter, the results of the checks are added. Never your credentials or your password. This information is used only to reply to you.</p>
+
   <h2>Deletion</h2>
-  <p>Uninstalling the application erases the data kept on the device.
-  Credentials placed in the iOS Keychain survive it &mdash; that is the
-  system&rsquo;s behaviour &mdash; and are erased the first time a new
-  installation starts.</p>
+  <p>Uninstalling the application erases the data kept on the device. Credentials placed in the iOS Keychain survive it &mdash; that is the system&rsquo;s behaviour &mdash; and are erased the first time a new installation starts.</p>
   <footer>
     <p>Publisher: Aissam Ihaddadene</p>
     <p>Contact: <a href="mailto:contact@trunkiptv.app">contact@trunkiptv.app</a></p>
-    <p>Last updated: 28 October 2026</p>
+    <p>Last updated: 19 December 2026</p>
   </footer>
 </article>
 </main>

@@ -25,7 +25,7 @@
 <main>
 <article class="document verre">
   <h1>Informativa sulla privacy</h1>
-  <p class="maj">Ultimo aggiornamento: 28 ottobre 2026</p>
+  <p class="maj">Ultimo aggiornamento: 19 dicembre 2026</p>
   <p>Trunk non raccoglie alcun dato personale. Non c&rsquo;è nessun account, nessuna registrazione, nessun server che ci appartenga.</p>
 
   <h2>Cosa viene conservato sul tuo dispositivo</h2>
@@ -41,13 +41,14 @@
   <p>Nulla di tutto questo viene inviato da nessuna parte.</p>
 
   <h2>Le tue credenziali</h2>
-  <p>Il nome utente e la password della tua fonte sono conservati nel Portachiavi iOS, cifrato dal sistema. Anche la cache del catalogo è cifrata.</p>
+  <p>Il nome utente e la password della tua fonte, o l&rsquo;indirizzo della tua playlist M3U, sono conservati nel Portachiavi iOS, cifrato dal sistema. Non vengono scritti in nessun altro file: l&rsquo;indirizzo di un canale o di un film viene ricostruito al momento di riprodurlo. Anche la cache del catalogo è cifrata.</p>
 
   <h2>Cosa contatta l&rsquo;applicazione</h2>
   <ul>
-    <li>Il server del tuo fornitore IPTV, di cui inserisci tu stesso l&rsquo;indirizzo. Riceve le tue credenziali e vede cosa riproduci. Trunk non ha alcun controllo su ciò che ne fa: consulta le sue condizioni.</li>
+    <li>Il server del tuo fornitore IPTV, di cui inserisci tu stesso l&rsquo;indirizzo. Riceve le tue credenziali e vede cosa riproduci. Trunk non ha alcun controllo su ciò che ne fa: consulta le sue condizioni. Molti fornitori danno solo un indirizzo in http://: le tue credenziali viaggiano allora senza cifratura, come in qualsiasi applicazione che usa quel server. Se il tuo fornitore offre un indirizzo in https://, preferiscilo.</li>
+    <li>I server di immagini indicati dalla tua playlist, per i loghi dei canali e alcune locandine. Sono scelti dal tuo fornitore, non da Trunk, e ricevono il tuo indirizzo IP.</li>
     <li>TMDB, per le locandine, le trame e i metadati. Gli vengono inviati solo un titolo o un identificativo di film, mai un&rsquo;informazione che ti riguarda.</li>
-    <li>YouTube, per le miniature e la riproduzione dei trailer. Un trailer viene riprodotto in una vista web di YouTube: deposita cookie e trasmette il tuo indirizzo IP a Google. È l&rsquo;unico punto dell&rsquo;applicazione in cui ciò accade.</li>
+    <li>YouTube, per le miniature e la riproduzione dei trailer. Un trailer viene riprodotto in una vista web di YouTube, in modalità «privacy avanzata» (youtube-nocookie.com): durante la riproduzione può depositare cookie e trasmette il tuo indirizzo IP a Google. È l&rsquo;unico punto dell&rsquo;applicazione in cui ciò accade.</li>
     <li>Un endpoint di test di connettività di Google e un endpoint di test di velocità di Cloudflare, usati unicamente per diagnosticare un problema di riproduzione. Ricevono il tuo indirizzo IP, nient&rsquo;altro.</li>
     <li>L&rsquo;App Store di Apple, per sapere se è disponibile una nuova versione di Trunk. Riceve il tuo indirizzo IP, il paese del tuo dispositivo e la lingua dell&rsquo;app, nient&rsquo;altro.</li>
   </ul>
@@ -55,12 +56,15 @@
   <h2>Nessun tracciamento</h2>
   <p>Nessun tracciamento, nessuna pubblicità, nessuna telemetria, nessuno strumento di misurazione del pubblico.</p>
 
+  <h2>Scriverci</h2>
+  <p>Se ci scrivi dall&rsquo;applicazione, il messaggio parte dal tuo client di posta: riceviamo il tuo indirizzo e-mail e, sotto il tuo testo, la versione di Trunk, il modello del dispositivo e la versione di iOS. Quando scrivi dalla diagnosi, vi si aggiunge il risultato dei controlli. Mai le tue credenziali né la tua password. Queste informazioni servono solo a risponderti.</p>
+
   <h2>Eliminazione</h2>
   <p>Disinstallare l&rsquo;applicazione cancella i dati conservati sul dispositivo. Le credenziali salvate nel Portachiavi iOS sopravvivono &mdash; è il comportamento del sistema &mdash; e vengono cancellate al primo avvio di una nuova installazione.</p>
   <footer>
     <p>Editore: Aissam Ihaddadene</p>
     <p>Contatto: <a href="mailto:contact@trunkiptv.app">contact@trunkiptv.app</a></p>
-    <p>Ultimo aggiornamento: 28 ottobre 2026</p>
+    <p>Ultimo aggiornamento: 19 dicembre 2026</p>
   </footer>
 </article>
 </main>
