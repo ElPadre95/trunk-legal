@@ -13,7 +13,7 @@ https://trunk-demo.demo-server.workers.dev/live/demo/demo/105.m3u8
 https://trunk-demo.demo-server.workers.dev/live/demo/demo/106.m3u8
 #EXTINF:-1 tvg-id="demo107" tvg-logo="" group-title="News",Bloomberg TV+ Europe
 https://trunk-demo.demo-server.workers.dev/live/demo/demo/107.m3u8
-#EXTINF:-1 tvg-id="demo108" tvg-logo="" group-title="Lifestyle & Culture",Red Bull TV
+#EXTINF:-1 tvg-id="demo108" tvg-logo="" group-title="Lifestyle & Culture",Classic Arts Showcase
 https://trunk-demo.demo-server.workers.dev/live/demo/demo/108.m3u8
 #EXTINF:-1 tvg-id="demo109" tvg-logo="" group-title="Lifestyle & Culture",Arirang TV
 https://trunk-demo.demo-server.workers.dev/live/demo/demo/109.m3u8

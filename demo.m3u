@@ -13,8 +13,8 @@ https://live-hls-apps-aja-fa.getaj.net/AJA/index.m3u8
 https://www.bloomberg.com/media-manifest/streams/us.m3u8
 #EXTINF:-1 tvg-id="bloomberg-eu" group-title="Info",Bloomberg TV+ Europe
 https://www.bloomberg.com/media-manifest/streams/eu.m3u8
-#EXTINF:-1 tvg-id="redbull-tv" group-title="Documentaire",Red Bull TV
-https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-id="classic-arts" group-title="Documentaire",Classic Arts Showcase
+https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
 #EXTINF:-1 tvg-id="arirang" group-title="Documentaire",Arirang TV
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="voyage-lune-1902" group-title="Films",Le Voyage dans la Lune (1902)
